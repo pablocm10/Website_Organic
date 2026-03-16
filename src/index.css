@@ -1,0 +1,17 @@
+:root {
+  --primary-green: #4CAF50;
+  --dark-green: #2E7D32;
+  --background: #f9fbf9;
+  --card-bg: #ffffff;
+  --text: #2c3e50; /* La variable por la que preguntaste */
+  --text-light: #7f8c8d;
+  --accent: #e67e22;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+}
+
